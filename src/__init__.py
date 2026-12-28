@@ -1,0 +1,1 @@
+"""Quantized residual PINN components."""
